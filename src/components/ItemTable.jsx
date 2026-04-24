@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function ItemTable({ items, deleteItem, updateItem }) {
+export default function ItemTable({ items, deleteItem, updateItem}) {
   const [editIndex, setEditIndex] = useState(null);
   const [editItem, setEditItem] = useState({});
 
@@ -29,6 +29,7 @@ export default function ItemTable({ items, deleteItem, updateItem }) {
         <p className="text-gray-500 text-center">No items added 🚫</p>
       ) : (
         <table className="w-full text-center">
+          
           <thead className="bg-purple-100">
             <tr>
               <th>Description</th>

@@ -10,10 +10,8 @@ export default function InvoicePreview({ client, items }) {
   const total = calculateTotal(subtotal, tax);
 
   return (
-    <div
-  id="invoice"
-  className="bg-white text-black p-8 rounded-xl shadow w-full max-w-[800px] mx-auto"
->
+    <div id="invoice" className="bg-white p-6 rounded-2xl shadow-xl">
+
   <div className="flex justify-between border-b pb-3 mb-4">
     <h2 className="text-2xl font-bold text-purple-700">Invoice</h2>
     <p className="text-gray-500">{client.date}</p>
