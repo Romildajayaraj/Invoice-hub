@@ -1,16 +1,120 @@
-# React + Vite
+# 🧾 Invoice Builder Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+The **Invoice Builder** is a modern and responsive web application that allows users to create, manage, edit, and download professional invoices بسهولة. It is designed with a clean UI and real-time calculations to improve user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🧾 Invoice Creation
 
-## Expanding the ESLint configuration
+* Add client details (Name, Address, Invoice Number, Date)
+* Add multiple items with:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+  * Description
+  * Quantity
+  * Unit Price
+  * Auto-calculated Amount
+
+### ✏️ Editing & Deletion
+
+* Edit item details (name, quantity, price)
+* Delete items instantly
+* Real-time updates in invoice preview
+
+### 🧮 Auto Calculations
+
+* Subtotal calculation
+* Tax calculation (18%)
+* Grand total update automatically
+
+### 🎨 UI/UX Features
+
+* Colorful modern UI using Tailwind CSS
+* Responsive layout
+* Clean and structured form design
+* Decorative navbar and styled components
+
+
+### 📄 PDF Export
+
+* Download invoice as PDF
+* Proper alignment for A4 format
+* Includes all invoice details and layout
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React JS
+* **Styling:** Tailwind CSS
+* **State Management:** React Hooks
+* **PDF Generation:** html2canvas + jsPDF
+
+---
+
+## 📂 Project Structure
+
+```id="rdmstr1"
+src/
+ ├── components/
+ │   ├── InvoiceForm.jsx
+ │   ├── ItemTable.jsx
+ │   ├── InvoicePreview.jsx
+ │   ├── DownloadButton.jsx
+ ├── utils/
+ │   ├── calculations.js
+ ├── App.jsx
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+
+### 1. Install dependencies
+
+```bash id="rdmcmd2"
+npm install
+```
+
+### 2. Run the project
+
+```bash id="rdmcmd3"
+npm run dev
+```
+
+---
+
+
+## 🎯 Key Highlights
+
+* Real-time invoice generation
+* Interactive and user-friendly UI
+* Professional PDF output
+* Beginner-friendly yet feature-rich project
+
+---
+
+## 🔮 Future Improvements
+
+* 🔔 Toast notifications instead of alerts
+* 💾 Save invoices using localStorage
+* 🌐 Currency conversion using API
+* 🖨️ Print invoice feature
+* 📊 Dashboard for invoice history
+
+---
+
+## 👩‍💻 Author
+
+**Romilda J**
+B.Tech Computer Science Engineering
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
